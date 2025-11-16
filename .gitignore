@@ -1,0 +1,12 @@
+__pycache__/
+*.py[cod]
+*.log
+*.sqlite3
+.env
+.venv/
+.uv/
+.cache/
+.mypy_cache/
+pytest_cache/
+alembic/versions/*.pyc
+.DS_Store
