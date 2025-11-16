@@ -13,7 +13,6 @@ def get_llm() -> ChatOpenAI:
         temperature=0.1,
         streaming=True,
         api_key=settings.openai_api_key,
-        model_kwargs={"reasoning_effort": "minimal"},
     )
 
 
